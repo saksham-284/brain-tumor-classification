@@ -1,0 +1,5 @@
+__pycache__
+myenv
+*.bat
+fine_tuned.ipnyb
+brain-tumor-mri.ipnyb
